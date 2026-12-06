@@ -4,7 +4,7 @@ Multilingual healthcare accessibility platform: upload a prescription, read it i
 
 ```
 frontend/  React + Vite + Tailwind      (port 5173)
-backend/   Express.js: auth, prescriptions, cart, SOS, orchestration  (port 5000)
+backend/   Express.js: auth, prescriptions, cart, SOS, orchestration  (port 5001)
 ml-api/    Flask: EasyOCR, IndicTrans2, EmbedChain + Mistral, Indic TTS (port 8000)
 ```
 Flow: browser -> Express -> Flask. The browser never calls Flask directly.
