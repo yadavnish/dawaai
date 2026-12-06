@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-paper text-ink font-sans text-lg antialiased; }
+  :focus-visible { @apply outline outline-4 outline-offset-2 outline-saffron; }
+}
+@layer components {
+  .btn { @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-lg px-5 py-2 font-bold transition-colors disabled:opacity-50; }
+  .btn-primary { @apply btn bg-teal text-white hover:bg-teal-dark; }
+  .btn-quiet { @apply btn border-2 border-teal text-teal-dark hover:bg-teal-soft; }
+  .btn-danger { @apply btn bg-alert text-white hover:bg-red-800; }
+  .field { @apply min-h-[48px] w-full rounded-lg border-2 border-line bg-white px-4 py-2; }
+  .panel { @apply rounded-xl border border-line bg-white p-5; }
+}

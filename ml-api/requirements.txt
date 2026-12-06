@@ -1,0 +1,6 @@
+# Core (OCR + API). Enough to run /ocr and the fallback chat/translate.
+flask>=3.0
+flask-cors>=4.0
+pillow
+numpy
+easyocr

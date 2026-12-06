@@ -1,0 +1,9 @@
+# Heavy models: GPU strongly recommended. Install after requirements.txt
+-r requirements.txt
+torch
+transformers>=4.41
+sentencepiece
+IndicTransToolkit
+embedchain[huggingface_hub]
+soundfile
+git+https://github.com/huggingface/parler-tts.git
